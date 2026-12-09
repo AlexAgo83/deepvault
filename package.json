@@ -63,5 +63,16 @@
     "vite": "^8.3.5",
     "vite-plugin-pwa": "^2.0.0",
     "vitest": "^5.0.5"
+  },
+  "overrides": {
+    "@typescript-eslint/typescript-estree": {
+      "minimatch": "11.0.12"
+    },
+    "cross-spawn": "7.1.1",
+    "terser": "5.51.3",
+    "workbox-build": {
+      "glob": "14.0.6"
+    },
+    "ws": "8.23.0"
   }
 }
