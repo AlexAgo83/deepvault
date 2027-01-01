@@ -66,13 +66,13 @@
   },
   "overrides": {
     "@typescript-eslint/typescript-estree": {
-      "minimatch": "11.0.12"
+      "minimatch": "^11.0.33"
     },
     "cross-spawn": "7.1.1",
     "terser": "5.51.3",
     "workbox-build": {
-      "glob": "14.0.6"
+      "glob": "^15.0.21"
     },
-    "ws": "8.23.0"
+    "ws": "^8.23.0"
   }
 }
