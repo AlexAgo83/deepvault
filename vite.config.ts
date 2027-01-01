@@ -78,7 +78,7 @@ export default defineConfig(({ mode }) => {
       headers: {
         'Cache-Control': 'no-store',
       },
-      host: '0.0.0.0',
+      host: '127.0.0.1',
       port: 4173,
       proxy: {
         '/api': {
@@ -91,7 +91,7 @@ export default defineConfig(({ mode }) => {
       headers: {
         'Cache-Control': 'no-store',
       },
-      host: '0.0.0.0',
+      host: '127.0.0.1',
       port: 4173,
     },
     test: {
